@@ -331,7 +331,7 @@ export default function Navbar() {
           {/* Logo */}
           <Link
             href="/"
-            className="flex w-40 md:w-full flex-col items-center my-2"
+            className="flex w-40 md:w-fit flex-col items-center my-2"
           >
             <img
               src="/logo/hello.png"

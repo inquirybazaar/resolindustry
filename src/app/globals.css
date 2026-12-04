@@ -16,6 +16,21 @@
   --font-heading: var(--font-ibm-plex-serif);
 }
 
+.pvc-pagination .swiper-pagination-bullet {
+  width: 9px;
+  height: 9px;
+  border-radius: 20px;
+  background: #13287a;
+  opacity: 0.25;
+  transition: all 0.3s ease;
+}
+
+.pvc-pagination .swiper-pagination-bullet-active {
+  width: 30px;
+  opacity: 1;
+  background: #d4a445;
+}
+
 html {
   background: #ffffff;
 }
@@ -911,12 +926,15 @@ body {
 }
 
 html {
-  overflow-x: hidden; /* fallback for old browsers */
+  overflow-x: hidden;
+  /* fallback for old browsers */
 }
 
 @supports (overflow: clip) {
+
   html,
   body {
-    overflow-x: clip; /* hides sideways overflow without creating a scroll container */
+    overflow-x: clip;
+    /* hides sideways overflow without creating a scroll container */
   }
 }

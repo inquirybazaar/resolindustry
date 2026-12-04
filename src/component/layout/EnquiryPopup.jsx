@@ -91,60 +91,7 @@ export default function EnquiryPopup({
   const closePopup = () => setIsOpen(false);
 
   // Lock background scrolling while the popup is open.
-  useEffect(() => {
-    if (!isOpen) return;
-
-    const scrollY = window.scrollY;
-    const body = document.body;
-    const html = document.documentElement;
-
-    const previousBodyStyles = {
-      position: body.style.position,
-      top: body.style.top,
-      left: body.style.left,
-      right: body.style.right,
-      width: body.style.width,
-      overflow: body.style.overflow,
-      paddingRight: body.style.paddingRight,
-    };
-
-    const previousHtmlOverflow = html.style.overflow;
-    const scrollbarWidth = window.innerWidth - html.clientWidth;
-
-    body.style.position = "fixed";
-    body.style.top = `-${scrollY}px`;
-    body.style.left = "0";
-    body.style.right = "0";
-    body.style.width = "100%";
-    body.style.overflow = "hidden";
-    html.style.overflow = "hidden";
-
-    if (scrollbarWidth > 0) {
-      body.style.paddingRight = `${scrollbarWidth}px`;
-    }
-
-    const handleEscape = (event) => {
-      if (event.key === "Escape") {
-        closePopup();
-      }
-    };
-
-    window.addEventListener("keydown", handleEscape);
-
-    return () => {
-      body.style.position = previousBodyStyles.position;
-      body.style.top = previousBodyStyles.top;
-      body.style.left = previousBodyStyles.left;
-      body.style.right = previousBodyStyles.right;
-      body.style.width = previousBodyStyles.width;
-      body.style.overflow = previousBodyStyles.overflow;
-      body.style.paddingRight = previousBodyStyles.paddingRight;
-      html.style.overflow = previousHtmlOverflow;
-
-      window.removeEventListener("keydown", handleEscape);
-      window.scrollTo(0, scrollY);
-    };
-  }, [isOpen]);
+ 
 
   const handleChange = (event) => {
     const { name, value } = event.target;
