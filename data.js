@@ -5,7 +5,6 @@ export const products = [
         href: "/products#polymers",
         products: [
             {
-                
                 name: "PVC Resin",
                 image: "/product-image/pvcresin.webp",
                 bannerImg: "/product-banner/pvc-banner.webp",
