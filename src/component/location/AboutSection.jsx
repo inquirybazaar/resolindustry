@@ -124,7 +124,7 @@ export default function AboutSection({ city }) {
                             {/* Main Image */}
                             <div className="group relative aspect-[4/4.2] overflow-hidden rounded-2xl bg-[#f5f6f8] shadow-2xl shadow-[#081640]/15">
                                 <Image
-                                    src="/images/pvc-resin-about.webp"
+                                    src="/product-image/pvcresin.webp"
                                     alt="PVC Suspension Grade Resin supplied by Resol Industries Limited"
                                     fill
                                     priority={false}
@@ -136,7 +136,7 @@ export default function AboutSection({ city }) {
                                 <div className="absolute inset-0 bg-gradient-to-t from-[#081640]/65 via-transparent to-transparent" />
 
                                 {/* Image Bottom Text */}
-                                <div className="absolute bottom-0 left-0 right-0 p-6 sm:p-8">
+                                {/* <div className="absolute bottom-0 left-0 right-0 p-6 sm:p-8">
                                     <p className="text-xs font-bold uppercase tracking-[3px] text-[#f7e08a]">
                                         Quality Polymer Solutions
                                     </p>
@@ -147,7 +147,7 @@ export default function AboutSection({ city }) {
                                         Supporting industrial and manufacturing
                                         requirements.
                                     </p>
-                                </div>
+                                </div> */}
                             </div>
 
                             {/* Experience Card */}

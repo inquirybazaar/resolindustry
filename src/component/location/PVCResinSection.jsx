@@ -25,7 +25,7 @@ const grades = [
     {
         grade: "K57",
         subtitle: "Lower K Value Grade",
-        image: "/products/pvc-k57.webp",
+        image: "/product-image/pvcresin.webp",
         description:
             "A lower K Value suspension PVC resin grade used in selected processing applications based on formulation.",
         applications: ["Selected PVC Products", "Specialized Processing", "PVC Compounds"],
@@ -33,7 +33,7 @@ const grades = [
     {
         grade: "K67",
         subtitle: "Rigid PVC Applications",
-        image: "/products/pvc-k67.webp",
+        image: "/product-image/pvcresin.webp",
         description:
             "A commonly used suspension grade for rigid PVC manufacturing, including pipes, fittings and profiles.",
         applications: ["PVC Pipes", "Pipe Fittings", "PVC Profiles"],
@@ -42,7 +42,7 @@ const grades = [
     {
         grade: "K70",
         subtitle: "Higher K Value Grade",
-        image: "/products/pvc-k70.webp",
+        image: "/product-image/pvcresin.webp",
         description:
             "A higher K Value grade used in selected applications requiring higher molecular weight characteristics.",
         applications: ["PVC Compounds", "Specialized Products", "Custom Applications"],
@@ -195,14 +195,14 @@ export default function PVCResinSection({ city }) {
                             <div className="group h-full overflow-hidden border border-gray-200 bg-white transition-all duration-500 hover:-translate-y-2 hover:border-[#d4a445] hover:shadow-[0_20px_55px_-20px_rgba(8,22,64,0.22)]">
 
                                 {/* Image */}
-                                <div className="relative h-[250px] overflow-hidden bg-[#f4f5f8]">
+                                <div className="relative aspect-square overflow-hidden bg-[#f4f5f8]">
 
                                     <Image
                                         src={item.image}
                                         alt={`Suspension Grade PVC Resin ${item.grade}`}
                                         fill
                                         sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                                        className="object-contain p-5 transition-transform duration-700 group-hover:scale-110"
+                                        className="object-cover transition-transform duration-700 group-hover:scale-105"
                                     />
 
                                     <div className="absolute left-4 top-4 bg-[#081640] px-4 py-2 text-xs font-black tracking-widest text-[#f7e08a]">
