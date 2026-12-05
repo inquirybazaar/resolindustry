@@ -15,12 +15,12 @@ import {
 
 const products = [
   "Polymers",
-    "PET Resin",
-    "Plasticizers",
-    "Calcium Carbonate",
-    "Citric Acid ",
-    "Melamine",
-    "Additives",
+  "PET Resin",
+  "Plasticizers",
+  "Calcium Carbonate",
+  "Citric Acid ",
+  "Melamine",
+  "Additives",
 ];
 
 const initialForm = {
@@ -91,7 +91,7 @@ export default function EnquiryPopup({
   const closePopup = () => setIsOpen(false);
 
   // Lock background scrolling while the popup is open.
- 
+
 
   const handleChange = (event) => {
     const { name, value } = event.target;
@@ -126,7 +126,7 @@ export default function EnquiryPopup({
       return;
     }
 
-   
+
 
     if (!/^[0-9]{10}$/.test(form.mobile)) {
       setError("Please enter a valid 10-digit mobile number.");
@@ -181,8 +181,8 @@ export default function EnquiryPopup({
       if (!response.ok || result?.success === false) {
         throw new Error(
           result?.message ||
-            result?.error ||
-            `Unable to submit your enquiry (HTTP ${response.status}). Please try again.`
+          result?.error ||
+          `Unable to submit your enquiry (HTTP ${response.status}). Please try again.`
         );
       }
 
@@ -244,7 +244,7 @@ export default function EnquiryPopup({
 
             {/* Left branding panel */}
             <div
-              className="relative flex min-h-[150px] flex-col overflow-hidden bg-cover bg-center p-4 sm:min-h-[220px] sm:p-7 md:min-h-[620px] md:p-9"
+              className="relative flex min-h-[150px] flex-col overflow-hidden bg-cover bg-center p-4 sm:min-h-[220px] sm:p-7 md:min-h-[450px] md:p-9"
               style={{
                 backgroundImage: `
                   linear-gradient(
@@ -257,16 +257,14 @@ export default function EnquiryPopup({
               }}
             >
               <div className="relative z-10">
-                <div className="text-5xl font-black leading-none tracking-tighter text-[#bd7a08]">
-                  R
-                </div>
+                <img src="/logo/logo.webp" alt="" className="w-30 h-30" />
 
-                <p className="mt-1 text-xs font-extrabold tracking-[0.45em] text-[#bd7a08]">
+                {/* <p className="mt-1 text-xs font-extrabold tracking-[0.45em] text-[#bd7a08]">
                   RESOL
-                </p>
+                </p> */}
               </div>
 
-              <div className="relative z-10 mt-5 sm:mt-8 md:mt-16">
+              <div className="relative z-10 mt-5">
                 <span className="text-[10px] font-bold tracking-[0.18em] text-[#b77c13] sm:text-xs">
                   YOUR TRUSTED POLYMER PARTNER
                 </span>

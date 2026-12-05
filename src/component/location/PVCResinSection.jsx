@@ -117,17 +117,17 @@ export default function PVCResinSection({ city }) {
                         return (
                             <div
                                 key={i}
-                                className="group flex items-center gap-3 border border-gray-200 bg-white p-4 transition-all duration-300 hover:-translate-y-1 hover:border-[#d4a445] hover:shadow-lg sm:p-5"
+                                className="group flex items-center gap-3 border border-gray-200 bg-[#081640] p-4 transition-all duration-300 hover:-translate-y-1 hover:border-[#d4a445] hover:shadow-lg sm:p-5"
                             >
-                                <div className="flex h-12 w-12 shrink-0 items-center justify-center bg-[#081640] text-[#f7e08a] transition-colors group-hover:bg-[#13287a]">
+                                <div className="flex h-12 w-12 shrink-0 items-center justify-center bg-[#fff] text-[#081640]transition-colors">
                                     <Icon size={22} />
                                 </div>
 
                                 <div>
-                                    <h3 className="text-sm font-black uppercase text-[#081640] sm:text-base">
+                                    <h3 className="text-sm font-black uppercase text-[#d4a445] sm:text-base">
                                         {item.title}
                                     </h3>
-                                    <p className="mt-1 text-[11px] text-gray-500 sm:text-xs">
+                                    <p className="mt-1 text-[11px] text-gray-200 sm:text-xs">
                                         {item.sub}
                                     </p>
                                 </div>

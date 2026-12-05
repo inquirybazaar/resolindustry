@@ -16,6 +16,7 @@ import {
 
 import "swiper/css";
 import "swiper/css/navigation";
+import { FaWhatsapp } from "react-icons/fa";
 
 const products = [
     {
@@ -190,9 +191,9 @@ export default function ProductSlider() {
                                                 href={whatsappLink(product)}
                                                 target="_blank"
                                                 rel="noopener noreferrer"
-                                                className="flex flex-1 items-center justify-center gap-1 rounded-md border border-[#d4a445] bg-gradient-to-r from-[#b8862b] via-[#f5bd24] to-[#d4a445] px-1 py-2 text-[10px] font-extrabold uppercase tracking-wide text-[#081640] transition-all duration-300 hover:brightness-110 sm:gap-1.5 sm:text-xs"
+                                                className="flex flex-1 items-center justify-center gap-1 rounded-md border border-green-500 bg-gradient-to-r from-green-400 via-green-500 to-green-600 px-1 py-2 text-[10px] font-extrabold uppercase tracking-wide text-[#fff] transition-all duration-300 hover:brightness-110 sm:gap-1.5 sm:text-xs"
                                             >
-                                                <MessageCircle size={14} />
+                                                <FaWhatsapp size={14} />
                                                 Inquiry
                                             </a>
 

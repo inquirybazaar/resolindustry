@@ -289,18 +289,18 @@ export default function IndustriesSlider({ city }) {
                 </div>
 
                 {/* Bottom CTA */}
-                <div className="mt-5 overflow-hidden rounded-2xl border border-[#d4a445]/30 bg-white p-4 shadow-[0_10px_35px_rgba(8,22,64,0.06)] sm:p-6 lg:flex lg:items-center lg:justify-between">
+                <div className="mt-5 overflow-hidden rounded-2xl border border-[#d4a445]/30 bg-[#081640] p-4 shadow-[0_10px_35px_rgba(8,22,64,0.06)] sm:p-6 lg:flex lg:items-center lg:justify-between">
 
                     <div>
                         <span className="text-xs font-extrabold uppercase tracking-[2px] text-[#b8862b]">
                             Industrial PVC Resin Requirements
                         </span>
 
-                        <h3 className="mt-2 text-xl font-extrabold text-[#081640] sm:text-2xl">
+                        <h3 className="mt-2 text-xl font-extrabold text-[#fff] sm:text-2xl">
                             Looking for a PVC Resin Supplier in {city}?
                         </h3>
 
-                        <p className="mt-2 text-sm leading-7 text-gray-500">
+                        <p className="mt-2 text-sm leading-7 text-gray-200">
                             Contact Resol Industries Limited for product
                             details, specifications and bulk pricing.
                         </p>
@@ -308,7 +308,7 @@ export default function IndustriesSlider({ city }) {
 
                     <a
                         href="https://wa.me/919355804591"
-                        className="group mt-6 inline-flex shrink-0 items-center justify-center gap-3 rounded-lg bg-gradient-to-r from-[#b8862b] via-[#f5bd24] to-[#d4a445] px-7 py-3.5 text-sm font-extrabold text-[#081640] shadow-lg transition-all duration-300 hover:scale-105 hover:shadow-xl lg:mt-0"
+                        className="group mt-6 inline-flex shrink-0 items-center justify-center gap-3 rounded-lg bg-gradient-to-r from-[#30bb2e] via-[#29dc3e] to-[#2eec03] px-7 py-3.5 text-sm font-extrabold text-[#fff] shadow-lg transition-all duration-300 hover:scale-105 hover:shadow-xl lg:mt-0"
                     >
                         <FaWhatsapp size={26} />
                         <span className="text-xs md:text-sm font-semibold">WhatsApp</span>

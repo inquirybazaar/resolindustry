@@ -78,7 +78,7 @@ export default function PVCWholesaleSection({ city }) {
 
             <div className="relative mx-auto max-w-[1450px] px-5 sm:px-8 lg:px-16">
                 {/* Main Layout */}
-                <div className="border-y border-gray-200 bg-white py-5 md:py-10">
+                <div className="border-y border-gray-200 bg-[#081640] py-5 md:py-10">
                     <div className="mx-auto max-w-[1450px] px-5 sm:px-8 lg:px-16">
 
                         <div className="flex flex-col justify-between gap-8 lg:flex-row lg:items-center">
@@ -88,25 +88,25 @@ export default function PVCWholesaleSection({ city }) {
 
                                 <div className="mb-4 flex items-center gap-3">
                                     <span className="h-[2px] w-10 bg-[#d4a445]" />
-                                    <span className="text-xs font-extrabold uppercase tracking-[0.22em] text-[#13287a]">
+                                    <span className="text-xs font-extrabold uppercase tracking-[0.22em] text-[#fff]">
                                         Industrial Bulk Supply
                                     </span>
                                 </div>
 
-                                <h2 className="text-3xl font-black leading-tight text-[#081640] sm:text-4xl lg:text-[42px]">
+                                <h2 className="text-3xl font-black leading-tight text-[#fff] sm:text-4xl lg:text-[42px]">
                                     PVC Resin Wholesale Supplier
                                     <span className="text-[#b8862b]">
                                         {" "}for Bulk Requirements
                                     </span>
                                 </h2>
 
-                                <p className="mt-5 max-w-3xl text-sm leading-7 text-gray-600 sm:text-[15px]">
+                                <p className="mt-5 max-w-3xl text-sm leading-7 text-gray-200 sm:text-[15px]">
                                     Industrial manufacturers and plastic processing companies often
                                     require PVC Resin in bulk quantities to support regular production
                                     schedules.
                                 </p>
 
-                                <p className="mt-2 max-w-3xl text-sm leading-7 text-gray-600 sm:text-[15px]">
+                                <p className="mt-2 max-w-3xl text-sm leading-7 text-gray-200 sm:text-[15px]">
                                     Choosing a dependable PVC Resin wholesale supplier can help
                                     businesses streamline raw material procurement and maintain
                                     better control over their purchasing requirements.
@@ -119,7 +119,7 @@ export default function PVCWholesaleSection({ city }) {
 
                                 {/* Social Icons */}
                                 <div className="flex items-center gap-3">
-                                    <span className="mr-1 text-[10px] font-extrabold uppercase tracking-widest text-gray-400">
+                                    <span className="mr-1 text-[10px] font-extrabold uppercase tracking-widest text-gray-200">
                                         Follow Us
                                     </span>
 
@@ -128,7 +128,7 @@ export default function PVCWholesaleSection({ city }) {
                                         target="_blank"
                                         rel="noopener noreferrer"
                                         aria-label="LinkedIn"
-                                        className="flex h-10 w-10 items-center justify-center border border-gray-200 text-[#081640] transition hover:border-[#d4a445] hover:bg-[#081640] hover:text-white"
+                                        className="flex h-10 w-10 items-center justify-center border border-gray-200 text-[#fff] transition hover:border-[#d4a445] hover:bg-[#081640] hover:text-white"
                                     >
                                         <FaLinkedinIn size={16} />
                                     </a>
@@ -138,7 +138,7 @@ export default function PVCWholesaleSection({ city }) {
                                         target="_blank"
                                         rel="noopener noreferrer"
                                         aria-label="Instagram"
-                                        className="flex h-10 w-10 items-center justify-center border border-gray-200 text-[#081640] transition hover:border-[#d4a445] hover:bg-[#081640] hover:text-white"
+                                        className="flex h-10 w-10 items-center justify-center border border-gray-200 text-[#fff] transition hover:border-[#d4a445] hover:bg-[#081640] hover:text-white"
                                     >
                                         <FaInstagram size={16} />
                                     </a>
@@ -148,7 +148,7 @@ export default function PVCWholesaleSection({ city }) {
                                         target="_blank"
                                         rel="noopener noreferrer"
                                         aria-label="Facebook"
-                                        className="flex h-10 w-10 items-center justify-center border border-gray-200 text-[#081640] transition hover:border-[#d4a445] hover:bg-[#081640] hover:text-white"
+                                        className="flex h-10 w-10 items-center justify-center border border-gray-200 text-[#fff] transition hover:border-[#d4a445] hover:bg-[#081640] hover:text-white"
                                     >
                                         <FaFacebookF size={15} />
                                     </a>
@@ -159,7 +159,7 @@ export default function PVCWholesaleSection({ city }) {
 
                                     <a
                                         href="tel:+919355804591"
-                                        className="group flex items-center justify-center gap-2 bg-[#081640] px-5 py-3.5 text-xs font-extrabold uppercase tracking-wider text-white transition hover:bg-[#13287a]"
+                                        className="group flex items-center border border-white justify-center gap-2 bg-[#fff] px-5 py-3.5 text-xs font-extrabold uppercase tracking-wider hover:text-white transition hover:bg-[#081640]"
                                     >
                                         <Phone size={16} />
                                         Call Now
