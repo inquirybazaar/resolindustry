@@ -69,7 +69,7 @@ export default function PVCResinSection({ city }) {
             <div className="pointer-events-none absolute -right-40 top-20 h-96 w-96 rounded-full bg-[#13287a]/[0.035] blur-3xl" />
             <div className="pointer-events-none absolute -left-40 bottom-20 h-96 w-96 rounded-full bg-[#d4a445]/[0.07] blur-3xl" />
 
-            <div className="relative mx-auto max-w-[1450px] px-5 sm:px-8 lg:px-16">
+            <div className="relative mx-auto max-w-[1450px] px-3 sm:px-8 lg:px-16">
 
                 {/* Section Heading */}
                 <div className="mb-8 grid gap-8 lg:grid-cols-[1fr_0.8fr] lg:items-end">
@@ -104,7 +104,7 @@ export default function PVCResinSection({ city }) {
                 </div>
 
                 {/* Intro Stats */}
-                <div className="mb-8 grid grid-cols-2 gap-4 md:grid-cols-4">
+                <div className="mb-8 grid grid-cols-2 sm:gap-4 gap-2 md:grid-cols-4">
 
                     {[
                         { icon: Package, title: "25 KG", sub: "Bag Packaging" },
@@ -117,7 +117,7 @@ export default function PVCResinSection({ city }) {
                         return (
                             <div
                                 key={i}
-                                className="group flex items-center gap-3 border border-gray-200 bg-[#081640] p-4 transition-all duration-300 hover:-translate-y-1 hover:border-[#d4a445] hover:shadow-lg sm:p-5"
+                                className="group flex items-center sm:gap-3 gap-2 border border-gray-200 bg-[#081640] sm:p-4 p-3 transition-all duration-300 hover:-translate-y-1 hover:border-[#d4a445] hover:shadow-lg"
                             >
                                 <div className="flex h-12 w-12 shrink-0 items-center justify-center bg-[#fff] text-[#081640]transition-colors">
                                     <Icon size={22} />

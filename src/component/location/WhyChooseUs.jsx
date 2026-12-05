@@ -106,7 +106,7 @@ export default function WhyChooseUs({ city }) {
                 </div>
 
                 {/* Slider */}
-                <div className="relative">
+                <div className="relative px-4">
 
                     <Swiper
                         modules={[Navigation, Autoplay]}
@@ -121,10 +121,10 @@ export default function WhyChooseUs({ city }) {
                         }}
                         loop={true}
                         spaceBetween={14}
-                        slidesPerView={1.2}
+                        slidesPerView={1}
                         breakpoints={{
                             480: {
-                                slidesPerView: 1.5,
+                                slidesPerView: 1,
                                 spaceBetween: 16,
                             },
                             640: {
@@ -188,7 +188,7 @@ export default function WhyChooseUs({ city }) {
                     <button
                         type="button"
                         aria-label="Previous feature"
-                        className="why-prev absolute -left-3 top-1/2 z-20 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full border border-[#d4a445]/50 bg-[#102A43] text-[#f5bd24] shadow-lg transition-all hover:bg-[#f5bd24] hover:text-[#081640] sm:-left-5 sm:h-11 sm:w-11"
+                        className="why-prev absolute -left-5 top-1/2 z-20 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full border border-[#d4a445]/50 bg-[#102A43] text-[#f5bd24] shadow-lg transition-all hover:bg-[#f5bd24] hover:text-[#081640] sm:-left-5 sm:h-11 sm:w-11"
                     >
                         <ChevronLeft size={23} />
                     </button>
@@ -196,7 +196,7 @@ export default function WhyChooseUs({ city }) {
                     <button
                         type="button"
                         aria-label="Next feature"
-                        className="why-next absolute -right-3 top-1/2 z-20 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full border border-[#d4a445]/50 bg-[#102A43] text-[#f5bd24] shadow-lg transition-all hover:bg-[#f5bd24] hover:text-[#081640] sm:-right-5 sm:h-11 sm:w-11"
+                        className="why-next absolute -right-5 top-1/2 z-20 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full border border-[#d4a445]/50 bg-[#102A43] text-[#f5bd24] shadow-lg transition-all hover:bg-[#f5bd24] hover:text-[#081640] sm:-right-5 sm:h-11 sm:w-11"
                     >
                         <ChevronRight size={23} />
                     </button>

@@ -107,7 +107,7 @@ export default function AboutSection({ city }) {
 
                             <Link
                                 href="/products/pvc-resin"
-                                className="inline-flex items-center gap-2 rounded-md border border-[#d4a445] px-6 py-3.5 text-sm font-bold text-[#081640] transition-all duration-300 hover:bg-[#d4a445] hover:text-[#081640]"
+                                className="flex flex-1 items-center justify-center gap-2 rounded-md border border-[#d4a445] px-6 py-3.5 text-sm font-bold text-[#081640] transition-all duration-300 hover:bg-[#d4a445] hover:text-[#081640]"
                             >
                                 Explore PVC Resin
                             </Link>

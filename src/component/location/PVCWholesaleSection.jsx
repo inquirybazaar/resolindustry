@@ -21,6 +21,7 @@ import {
     FaFacebookF,
     FaInstagram,
     FaLinkedinIn,
+    FaWhatsapp,
 } from "react-icons/fa";
 
 const benefits = [
@@ -76,7 +77,7 @@ export default function PVCWholesaleSection({ city }) {
             <div className="pointer-events-none absolute -left-40 top-20 h-96 w-96 rounded-full bg-[#13287a]/[0.035] blur-3xl" />
             <div className="pointer-events-none absolute -right-40 bottom-0 h-96 w-96 rounded-full bg-[#d4a445]/[0.07] blur-3xl" />
 
-            <div className="relative mx-auto max-w-[1450px] px-5 sm:px-8 lg:px-16">
+            <div className="relative mx-auto max-w-[1450px] px-3 sm:px-8 lg:px-16">
                 {/* Main Layout */}
                 <div className="border-y border-gray-200 bg-[#081640] py-5 md:py-10">
                     <div className="mx-auto max-w-[1450px] px-5 sm:px-8 lg:px-16">
@@ -169,9 +170,9 @@ export default function PVCWholesaleSection({ city }) {
                                         href="https://wa.me/919355804591"
                                         target="_blank"
                                         rel="noopener noreferrer"
-                                        className="group flex items-center justify-center gap-2 border border-[#d4a445] bg-white px-5 py-3.5 text-xs font-extrabold uppercase tracking-wider text-[#081640] transition hover:bg-[#d4a445]"
+                                        className="group flex items-center justify-center gap-2 border border-green-600 hover:border-[#d4a445] bg-green-500 px-5 py-3.5 text-xs font-extrabold uppercase tracking-wider text-[#fff] transition hover:bg-[#d4a445]"
                                     >
-                                        <MessageCircle size={17} />
+                                        <FaWhatsapp size={17} />
                                         WhatsApp
                                         <ArrowUpRight size={15} />
                                     </a>

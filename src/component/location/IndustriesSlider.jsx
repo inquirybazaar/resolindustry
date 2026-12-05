@@ -155,7 +155,7 @@ export default function IndustriesSlider({ city }) {
                 </div>
 
                 {/* Industry Slider */}
-                <div className="relative">
+                <div className="relative px-2">
 
                     <Swiper
                         modules={[Navigation, Autoplay]}
@@ -170,10 +170,10 @@ export default function IndustriesSlider({ city }) {
                         }}
                         loop={true}
                         spaceBetween={16}
-                        slidesPerView={1.2}
+                        slidesPerView={1}
                         breakpoints={{
                             480: {
-                                slidesPerView: 1.5,
+                                slidesPerView: 1,
                                 spaceBetween: 18,
                             },
                             640: {
@@ -250,7 +250,7 @@ export default function IndustriesSlider({ city }) {
                                         {/* Bottom Link */}
                                         <div className="mt-auto pt-4">
                                             <Link
-                                                href="/contact"
+                                                href="/contact-us"
                                                 className="flex items-center justify-between border-t border-gray-100 pt-2 text-sm font-bold text-[#081640] transition-colors duration-300 hover:text-[#b8862b]"
                                             >
                                                 Discuss Your Requirement
@@ -273,7 +273,7 @@ export default function IndustriesSlider({ city }) {
                     <button
                         type="button"
                         aria-label="Previous industries"
-                        className="industry-prev absolute -left-3 top-1/2 z-20 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full border border-[#d4a445]/50 bg-[#081640] text-[#f5bd24] shadow-lg transition-all duration-300 hover:bg-[#f5bd24] hover:text-[#081640] sm:-left-12 sm:h-12 sm:w-12"
+                        className="industry-prev absolute -left-5 top-1/2 z-20 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full border border-[#d4a445]/50 bg-[#081640] text-[#f5bd24] shadow-lg transition-all duration-300 hover:bg-[#f5bd24] hover:text-[#081640] sm:-left-12 sm:h-12 sm:w-12"
                     >
                         <ChevronLeft size={24} />
                     </button>
@@ -281,7 +281,7 @@ export default function IndustriesSlider({ city }) {
                     <button
                         type="button"
                         aria-label="Next industries"
-                        className="industry-next absolute -right-3 top-1/2 z-20 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full border border-[#d4a445]/50 bg-[#081640] text-[#f5bd24] shadow-lg transition-all duration-300 hover:bg-[#f5bd24] hover:text-[#081640] sm:-right-12 sm:h-12 sm:w-12"
+                        className="industry-next absolute -right-5 top-1/2 z-20 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full border border-[#d4a445]/50 bg-[#081640] text-[#f5bd24] shadow-lg transition-all duration-300 hover:bg-[#f5bd24] hover:text-[#081640] sm:-right-12 sm:h-12 sm:w-12"
                     >
                         <ChevronRight size={24} />
                     </button>
