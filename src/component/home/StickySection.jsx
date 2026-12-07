@@ -32,20 +32,18 @@ export default function FloatingGif() {
 
             <div className="fixed bottom-2 right-2 md:bottom-6 md:right-6 z-[999]">
                 {/* MOBILE: MP4 video */}
-                <video
-                    src="/themegif2.mp4"
-                    autoPlay
-                    loop
-                    muted
-                    playsInline
-                    preload="auto"
-                    aria-label="Resol Industries Limited"
-                    className="block md:hidden h-20 w-20 object-contain"
+                <Image
+                    src="/resol_badge_compressed.gif"
+                    alt="Resol Industries Limited"
+                    width={140}
+                    height={140}
+                    unoptimized
+                    className="block md:hidden h-25 w-25 object-contain"
                 />
 
                 {/* DESKTOP: GIF */}
                 <Image
-                    src="/themegif2.gif"
+                    src="/resol_badge_compressed.gif"
                     alt="Resol Industries Limited"
                     width={140}
                     height={140}
