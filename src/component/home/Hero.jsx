@@ -75,7 +75,7 @@ export default function HeroSlider({ loading }) {
             <div className="relative h-full w-full md:absolute md:inset-0 md:aspect-auto">
                 {/* Hero image: the LCP element, optimized + preloaded */}
                 <Image
-                    src="/12.jpeg"
+                    src="/12.webp"
                     alt=""
                     fill
                     priority
@@ -91,7 +91,7 @@ export default function HeroSlider({ loading }) {
                         muted
                         loop
                         playsInline
-                        preload="metadata"
+                        preload="none"
                         onPlaying={() => setVideoReady(true)}
                         onError={() => setVideoFailed(true)}
                         onStalled={() => setVideoReady(false)}

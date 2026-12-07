@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useEffect, useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import {
@@ -257,10 +257,51 @@ export default function Navbar() {
   const [quoteOpen, setQuoteOpen] = useState(false);
   const pathname = usePathname();
   const isAdminRoute = pathname.startsWith("/admin");
-
+  const typingRef = useRef(null);
   if (isAdminRoute) {
     return null;
   }
+  useEffect(() => {
+    const element = typingRef.current;
+    if (!element) return;
+
+    const text = "Resol Industries Limited";
+
+    let index = 0;
+    let deleting = false;
+    let timeout;
+
+    const type = () => {
+      if (!deleting) {
+        index++;
+        element.textContent = text.slice(0, index);
+
+        if (index === text.length) {
+          deleting = true;
+          timeout = setTimeout(type, 2500);
+          return;
+        }
+
+        timeout = setTimeout(type, 100);
+      } else {
+        index--;
+        element.textContent = text.slice(0, index);
+
+        if (index === 0) {
+          deleting = false;
+          timeout = setTimeout(type, 500);
+          return;
+        }
+
+        timeout = setTimeout(type, 55);
+      }
+    };
+
+    element.textContent = "";
+    timeout = setTimeout(type, 300);
+
+    return () => clearTimeout(timeout);
+  }, []);
 
   const [typedText, setTypedText] = useState("");
   const [isDeleting, setIsDeleting] = useState(false);
@@ -341,8 +382,11 @@ export default function Navbar() {
               className="h-auto object-contain md:w-[80px] w-12"
               priority
             />
-            <p className="mt-0.5 flex h-4 items-center text-[10px] md:text-base font-medium tracking-wide text-white">
-              {typedText}
+            <p
+              ref={typingRef}
+              className="mt-0.5 flex h-4 items-center whitespace-nowrap text-[10px] font-medium tracking-wide text-white md:text-sm"
+            >
+              Resol Industries Limited
             </p>
           </Link>
 

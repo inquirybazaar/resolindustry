@@ -139,7 +139,7 @@ export default function Preloader({ onComplete }) {
                 src="/video/resol_2.mp4"
                 muted
                 playsInline
-                preload="auto"
+                preload="metadata"
             />
 
             {/* OVERLAY */}
