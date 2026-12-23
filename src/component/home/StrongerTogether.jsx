@@ -17,82 +17,102 @@ const industries = [
     {
         name: "Packaging",
         image: "/1/Clear_01_Packaging.png",
+        alt: "Stand-up pouches and clear packs filled with nuts and grains",
     },
     {
         name: "Automotive",
         image: "/1/Clear_02_Automotive.png",
+        alt: "Black moulded plastic car parts in front of a dark blue SUV",
     },
     {
         name: "Construction",
         image: "/1/Clear_03_Construction.png",
+        alt: "PVC pipes, fittings and profiles at a building construction site",
     },
     {
         name: "Electrical & Wiring",
         image: "/1/Clear_04_Electrical_Wiring.png",
+        alt: "Coloured cable coils, orange conduit and white electrical junction boxes",
     },
     {
         name: "Medical",
         image: "/1/Clear_05_Medical.png",
+        alt: "Clear plastic syringes, vials and medical tubing components",
     },
     {
         name: "Pharmaceutical",
         image: "/1/Clear_06_Pharmaceutical.png",
+        alt: "Pill bottles, blister packs and tablets",
     },
     {
         name: "Agriculture",
         image: "/1/Clear_07_Agriculture.png",
+        alt: "Black irrigation pipes running between rows of young plants beside a greenhouse",
     },
     {
         name: "Food Packaging",
         image: "/1/Clear_08_Food_Packaging.png",
+        alt: "Clear plastic food containers filled with fresh fruit",
     },
     {
         name: "Household Products",
         image: "/1/Clear_09_Household_Products.png",
+        alt: "Colourful plastic buckets, storage boxes and a laundry basket",
     },
     {
         name: "Furniture",
         image: "/1/Clear_10_Furniture.png",
+        alt: "Moulded plastic chairs with a perforated pattern around tables",
     },
     {
         name: "Footwear",
         image: "/1/Clear_11_Footwear.png",
+        alt: "Navy slip-on shoe surrounded by orange, white and black shoe soles",
     },
     {
         name: "Textiles",
         image: "/1/Clear_12_Textiles.png",
+        alt: "White yarn spools on a textile machine",
     },
     {
         name: "Appliances",
         image: "/1/Clear_13_Appliances.png",
+        alt: "Home appliances including a washing machine, refrigerator, microwave and blender",
     },
     {
         name: "Toys",
         image: "/1/Clear_14_Toys.png",
+        alt: "Colourful plastic building blocks and a toy truck with a teddy bear",
     },
     {
         name: "Industrial Components",
         image: "/1/Clear_15_Industrial_Components.png",
+        alt: "Black and white moulded plastic gears and machine components",
     },
     {
         name: "Water Treatment",
         image: "/1/Clear_16_Water_Treatment.png",
+        alt: "Blue water treatment tanks with filters and connecting pipes",
     },
     {
         name: "Cosmetics",
         image: "/1/Clear_17_Cosmetics.png",
+        alt: "Pink, white and purple cosmetic bottles, jars and tubes",
     },
     {
         name: "Sports & Fitness",
         image: "/1/Clear_18_Sports_Fitness.png",
+        alt: "Dumbbells, kettlebell, yoga mat, foam roller and shaker bottle",
     },
     {
         name: "Extrusion Profiles",
         image: "/1/Clear_19_Extrusion_Profiles.png",
+        alt: "White extruded plastic pipe and multi-chamber profiles",
     },
     {
         name: "Recycling",
         image: "/1/Clear_20_Recycling.png",
+        alt: "Shredded blue and white plastic on a recycling conveyor",
     },
 ];
 
@@ -615,7 +635,7 @@ export default function StrongerTogether() {
                                         industry.image
                                     }
 
-                                    alt=""
+                                    alt={industry.alt}
 
                                     draggable={
                                         false

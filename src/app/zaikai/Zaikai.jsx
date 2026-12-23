@@ -136,7 +136,7 @@ export default function Zaikai() {
             <section className="relative isolate overflow-hidden bg-[#06142c] text-white">
                 <Image
                     src={HERO_IMAGE}
-                    alt=""
+                    alt="Interactive display, webcam, router, mini PC, USB drives and document camera"
                     fill
                     priority
                     sizes="100vw"

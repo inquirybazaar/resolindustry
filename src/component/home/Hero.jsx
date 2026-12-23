@@ -77,7 +77,7 @@ export default function HeroSlider({ loading }) {
                 {/* Hero image: the LCP element, optimized + preloaded */}
                 <Image
                     src="/12.webp"
-                    alt=""
+                    alt="Petrochemical plant with processing towers and storage tanks at dusk"
                     fill
                     priority
                     sizes="100vw"

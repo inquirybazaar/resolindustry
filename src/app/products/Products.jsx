@@ -89,7 +89,7 @@ export default function Products() {
                 <div className="absolute inset-0 -z-10">
                     <Image
                         src="/polymer-raw-materials-image-800x600-1.webp"
-                        alt=""
+                        alt="Clear polymer granules spilling from a glass jar beside coloured plastic pellets"
                         fill
                         priority
                         sizes="100vw"

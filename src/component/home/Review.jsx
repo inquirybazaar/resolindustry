@@ -53,7 +53,7 @@ export default function ReviewsSection() {
             <div className="absolute inset-0">
                 <img
                     src="/WhatsApp Image 2026-10-14 at 4.54.26 PM.jpeg"
-                    alt=""
+                    alt="Container ship loaded with cargo beside port cranes at sunset"
                     className="h-full w-full object-cover object-center"
                     draggable="false"
                 />

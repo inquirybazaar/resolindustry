@@ -51,7 +51,7 @@ export default function SupplyChainSection() {
       {/* Desktop background map */}
       <Image
         src="/map.jpeg"
-        alt=""
+        alt="Map of India showing Resol Industries' pan-India distribution network"
         fill
         priority={false}
         sizes="100vw"
