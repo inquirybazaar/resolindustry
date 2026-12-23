@@ -132,6 +132,7 @@ export default function Zaikai() {
 
     return (
         <main className="overflow-hidden bg-[#f7f9fc] text-[#111b2f]">
+            <h1 className="sr-only">Zaikai</h1>
             <section className="relative isolate overflow-hidden bg-[#06142c] text-white">
                 <Image
                     src={HERO_IMAGE}
@@ -157,13 +158,13 @@ export default function Zaikai() {
                             <span className="h-px w-9 bg-[#83d7ed]" />
                             Zaikai technology
                         </p>
-                        <h1
+                        <h2
                             className={`${serif.className} max-w-[620px] text-[clamp(2.6rem,8vw,5.25rem)] font-semibold leading-[1] tracking-[-0.02em]`}
                         >
                             Technology
                             <br />
                             made <span className="text-[#8fdcf5]">useful.</span>
-                        </h1>
+                        </h2>
                         <p className="mt-5 max-w-[420px] text-base leading-7 text-white/90 sm:mt-6 sm:text-lg">
                             Smart solutions for modern spaces — work, learn, collaborate
                             and create.

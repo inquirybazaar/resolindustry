@@ -273,6 +273,7 @@ export default function ContactPage() {
 
     return (
         <main className="bg-[#f8fafc] text-[#071a3d] overflow-hidden">
+            <h1 className="sr-only">Contact Resol Industries</h1>
             <section className="relative flex h-[70vh] md:min-h-[85vh] items-center overflow-hidden">
                 {/* Background Image with Continuous Zoom */}
                 <div
@@ -508,7 +509,7 @@ export default function ContactPage() {
                             </span>
                         </div>
 
-                        <h1 className="text-5xl font-black uppercase leading-[1.02] tracking-tight text-white sm:text-6xl md:text-7xl">
+                        <h2 className="text-5xl font-black uppercase leading-[1.02] tracking-tight text-white sm:text-6xl md:text-7xl">
                             {displayText.split(" ").map((word, index) => (
                                 <span key={index}>
                                     {index > 0 && " "}
@@ -528,7 +529,7 @@ export default function ContactPage() {
                                     |
                                 </span>
                             )}
-                        </h1>
+                        </h2>
 
                         <div className="mt-8 flex flex-wrap gap-3">
 

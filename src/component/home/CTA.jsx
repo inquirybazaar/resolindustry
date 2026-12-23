@@ -717,7 +717,7 @@ export default function CustomerCareCTA() {
                             "
                         >
 
-                            <h1
+                            <h2
                                 ref={titleRef}
                                 className="
                                     relative
@@ -737,7 +737,7 @@ export default function CustomerCareCTA() {
                                 "
                             >
                                 Customer Care
-                            </h1>
+                            </h2>
 
                         </div>
 

@@ -136,9 +136,9 @@ const ChemicalBanner = ({ properties, specifications, bannerImage, product }) =>
                         <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-[#0d2461]/25">
                             <Package size={20} strokeWidth={1.5} className="text-[#0d2461]" />
                         </div>
-                        <h3 className="text-lg font-bold uppercase tracking-tight text-[#0d2461] lg:-mt-1">
+                        <h2 className="text-lg font-bold uppercase tracking-tight text-[#0d2461] lg:-mt-1">
                             {product.name}
-                        </h3>
+                        </h2>
                     </div>
 
                     <p className="mt-3 text-[13px] text-[#0d2461]/90">{product.shortDescription}</p>
@@ -280,6 +280,7 @@ export default function ProductPage({ product }) {
 
     return (
         <main className="min-h-screen overflow-x-hidden text-[#071a3d]" style={{ backgroundColor: "#ffffff" }}>
+            <h1 className="sr-only">{product.h1 || product.name}</h1>
             <ChemicalBanner product={product} properties={properties} specifications={specifications} bannerImage={bannerImage} />
 
             {whyChoose.pointers?.length > 0 && (

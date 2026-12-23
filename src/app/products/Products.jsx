@@ -84,6 +84,7 @@ export default function Products() {
 
     return (
         <main className="overflow-hidden bg-white">
+            <h1 className="sr-only">Our Products</h1>
             <section className="relative isolate  overflow-hidden bg-[#071a3d] text-white sm:min-h-[550px]">
                 <div className="absolute inset-0 -z-10">
                     <Image
@@ -116,14 +117,14 @@ export default function Products() {
                                 Materials that move industry
                             </span>
                         </motion.div>
-                        <motion.h1
+                        <motion.h2
                             variants={intro}
                             className="text-[clamp(3.25rem,8vw,6rem)] font-medium leading-[0.94] tracking-[-0.055em]"
                         >
                             Reliable materials.
                             <br />
                             <span className="text-[#e5b454]">Real progress.</span>
-                        </motion.h1>
+                        </motion.h2>
                     </motion.div>
                 </div>
             </section>

@@ -67,6 +67,7 @@ export default function HeroSlider({ loading }) {
 
     return (
         <section className="relative w-full h-screen overflow-hidden bg-black md:h-[100svh] md:min-h-[650px] md:pt-0">
+            <h1 className="sr-only">Home</h1>
             <style dangerouslySetInnerHTML={{ __html: HERO_CSS }} />
             <noscript>
                 <style>{`.hero-char{opacity:1!important;animation:none!important}`}</style>
@@ -113,7 +114,7 @@ export default function HeroSlider({ loading }) {
                         </p>
 
                         {/* Full text is rendered on the server; only the reveal is animated */}
-                        <h1 className="font-heading text-2xl font-semibold uppercase leading-tight tracking-tight sm:text-4xl md:text-6xl lg:text-7xl">
+                        <h2 className="font-heading text-2xl font-semibold uppercase leading-tight tracking-tight sm:text-4xl md:text-6xl lg:text-7xl">
                             {WORDS.map(({ word, start }, wi) => (
                                 <span key={wi}>
                                     {wi > 0 && " "}
@@ -133,7 +134,7 @@ export default function HeroSlider({ loading }) {
                                     </span>
                                 </span>
                             ))}
-                        </h1>
+                        </h2>
 
                         <p className="mx-auto mt-4 max-w-2xl text-sm leading-6 text-white/85 sm:text-base md:mt-6 md:text-xl md:leading-7">
                             A Reliable Solution For All Your Polymer Needs.

@@ -70,7 +70,7 @@ export default function Articles() {
                 />
                 <div className="mx-auto max-w-[1280px] text-center">
                     <h1 className="text-[clamp(3rem,8vw,6rem)] font-medium leading-[0.95] tracking-[-0.06em]">
-                        Our articles
+                        Our Articles
                     </h1>
                     <p className="mt-2 text-base leading-7 text-white/65 sm:text-lg sm:leading-8">
                         Explore the latest stories, insights and updates from Resol Industries Limited.

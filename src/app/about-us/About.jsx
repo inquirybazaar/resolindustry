@@ -389,6 +389,7 @@ export default function AboutUsContent() {
             ref={mainRef}
             className="bg-[#071a3d]"
         >
+            <h1 className="sr-only">About Resol Industries</h1>
 
             <section
                 ref={heroRef}
