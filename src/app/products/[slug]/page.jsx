@@ -29,7 +29,7 @@ export async function generateMetadata({ params }) {
 
     const title = product.metaTitle || `${product.name} | Resol Industries Limited`;
     const description = product.metaDescription || product.shortDescription || `Explore ${product.name} from Resol Industry.`;
-    const siteUrl = process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "");
+    const siteUrl = "https://www.resolindustries.com";
     const canonicalUrl = siteUrl ? `${siteUrl}${product.href}` : undefined;
     const imagePath = product.bannerImg || product.image;
     const imageUrl = siteUrl && imagePath?.startsWith("/") ? `${siteUrl}${imagePath}` : imagePath;

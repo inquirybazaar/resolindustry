@@ -23,6 +23,12 @@ const FAQSection = dynamic(() => import("@/component/home/Faq"));
 const CustomerCareCTA = dynamic(() => import("@/component/home/CTA"));
 const Form = dynamic(() => import("@/component/home/Form"));
 
+export const metadata = {
+  alternates: {
+    canonical: "https://www.resolindustries.com/",
+  },
+};
+
 export default function Home() {
   return (
     <>

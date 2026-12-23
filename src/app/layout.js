@@ -18,9 +18,6 @@ const ibmPlexSerif = IBM_Plex_Serif({
 export const metadata = {
   title: "Resol Industries | Polymer & Chemical Raw Material Supplier",
   description: "Explore polymer and chemical raw materials from Resol Industries, including PVC Resin, Calcium Carbonate, polymers and industrial chemicals. Enquire with our team.",
-  alternates: {
-    canonical: "https://www.resolindustries.com/",
-  },
 };
 
 const structuredData = {
