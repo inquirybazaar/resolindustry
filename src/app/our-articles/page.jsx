@@ -2,8 +2,8 @@ import React from 'react'
 import Articles from './Articles'
 
 export const metadata = {
-    title: "Polymer & Chemical Industry Insights | Resol Industries Limited Blog",
-    description: "Explore Resol Industries Limited blog for insights on polymers, PVC Resin, Calcium Carbonate, chemical applications, industry trends, and material selection for industrial use.",
+    title: "Our Articles | Resol Industries",
+    description: "Explore Our Articles from Resol Industries. Contact our team for product information and supply enquiries.",
 };
 
 export default function page() {

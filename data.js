@@ -9,8 +9,8 @@ export const products = [
                 image: "/product-image/pvcresin.webp",
                 bannerImg: "/product-banner/pvc-banner.webp",
                 href: "/products/pvc-resin",
-                metaTitle: "PVC Resin Importer in India | Grades & Supply – Resol Industries Limited",
-                metaDescription: "Looking for a reliable PVC Resin importer in India? Resol Industries Limited supplies Suspension Grade PVC Resin for profiles, pipes, fittings, and industrial applications.",
+                metaTitle: "PVC Resin Supplier in India | Resol Industries",
+                metaDescription: "Explore PVC Resin, including suspension-grade material for pipes, profiles and fittings. Contact Resol Industries for grade details and supply enquiries.",
                 shortDescription: "PVC Resin for rigid PVC applications, supplied by RIL as a trusted PVC Resin Importer and Supplier in India.",
                 productSpecifications: [
                     { Specification: "K Value", Details: "57, 67, 70" },
@@ -64,8 +64,8 @@ export const products = [
                 image: "/product-image/EVA_1.webp",
                 bannerImg: "/product-banner/eva.webp",
                 href: "/products/eva-resin",
-                metaTitle: "EVA Importer in India | Resol Industries Limited",
-                metaDescription: "Resol Industries Limited is a trusted EVA importer and supplier in India, offering multiple VA grades for footwear, adhesives, films, packaging, and solar panel applications.",
+                metaTitle: "EVA Resin Supplier in India | Resol Industries",
+                metaDescription: "Explore EVA Resin for footwear, adhesives, films, packaging and solar applications. Contact Resol Industries for available grades and supply enquiries.",
                 shortDescription: "Flexible and versatile EVA for footwear, adhesives, films, packaging, and solar panel applications.",
 
                 keyProperties: [
@@ -150,8 +150,8 @@ export const products = [
                 image: "/product-image/Polyethylene.webp",
                 bannerImg: "/product-banner/Polyethylene-banner.webp",
                 href: "/products/polyethylene",
-                metaTitle: "Polyethylene Importer in India | Resol Industries Limited",
-                metaDescription: "Source LDPE, HDPE, and LLDPE from Resol Industries Limited, a reliable Polyethylene importer and supplier in India for films, pipes, packaging, containers, and industrial applications.",
+                metaTitle: "Polyethylene (PE) Supplier in India | Resol Industries",
+                metaDescription: "Explore Polyethylene (PE), including LDPE, HDPE and LLDPE, for packaging, pipes and industrial applications. Enquire with Resol Industries.",
                 shortDescription: "Versatile and durable Polyethylene (PE) for films, pipes, containers, packaging, cables, stretch wraps, and other industrial applications.",
 
                 keyProperties: [
@@ -234,8 +234,8 @@ export const products = [
                 image: "/product-image/Polypropylene.webp",
                 bannerImg: "/product-banner/pp-banner.webp",
                 href: "/products/polypropylene",
-                metaTitle: "Polypropylene Importer in India | Resol Industries Limited",
-                metaDescription: "Resol Industries Limited supplies Polypropylene (PP) as a trusted importer in India for packaging, automotive components, textiles, household products, and industrial applications.",
+                metaTitle: "Polypropylene (PP) Supplier in India | Resol Industries",
+                metaDescription: "Explore Polypropylene (PP) for packaging, automotive, textile and household applications. Contact Resol Industries for grade details and supply enquiries.",
                 shortDescription: "Lightweight and durable Polypropylene (PP) for automotive components, packaging, textiles, household products, and other industrial applications.",
 
                 keyProperties: [
@@ -320,8 +320,8 @@ export const products = [
                 image: "/product-image/PSS_.webp",
                 bannerImg: "/product-banner/ps-banner.webp",
                 href: "/products/polystyrene",
-                metaTitle: "Polystyrene Importer in India | Resol Industries Limited",
-                metaDescription: "Looking for a Polystyrene importer in India? Resol Industries Limited supplies PS grades for packaging, disposable cutlery, laboratory products, electronics, and molded applications.",
+                metaTitle: "Polystyrene (PS) Supplier in India | Resol Industries",
+                metaDescription: "Explore Polystyrene (PS) for packaging, molded products and industrial applications. Contact Resol Industries for grade information and supply enquiries.",
                 shortDescription: "Rigid and versatile Polystyrene (PS) for packaging, disposable cutlery, labware, electronics, and other industrial applications.",
 
                 keyProperties: [
@@ -406,8 +406,8 @@ export const products = [
                 image: "/product-image/POE.webp",
                 bannerImg: "/product-banner/POE_banner.webp",
                 href: "/products/poe",
-                metaTitle: "POE Importer in India | Polyolefin Elastomer | Resol Industries Limited",
-                metaDescription: "Resol Industries Limited is a reliable Polyolefin Elastomer (POE) importer and supplier in India for automotive components, cable coatings, footwear, and polymer modification applications.",
+                metaTitle: "Polyolefin Elastomer (POE) Supplier in India | Resol Industries",
+                metaDescription: "Explore Polyolefin Elastomer (POE) for polymer modification, automotive parts and cable applications. Contact Resol Industries for product details and supply enquiries.",
                 shortDescription: "Flexible and impact-resistant Polyolefin Elastomer (POE) for automotive parts, cable coatings, footwear, and other industrial applications.",
 
                 keyProperties: [
@@ -498,8 +498,8 @@ export const products = [
                 bannerImg: "/product-banner/pts_jumbo_bann_corr_.webp",
                 href: "/products/pet-resin",
                 packagingSize: "1100 / 1150 KG",
-                metaTitle: "PET Resin Importer in India | Resol Industries Limited",
-                metaDescription: "Source PET Resin from Resol Industries Limited, a trusted importer and supplier in India for plastic bottles, food containers, packaging films, textile fibers, and industrial applications.",
+                metaTitle: "PET Resin Supplier in India | Resol Industries",
+                metaDescription: "Explore PET Resin for bottles, food containers, packaging and textile applications. Contact Resol Industries for product specifications and supply enquiries.",
                 shortDescription: "Strong, lightweight, and recyclable PET Resin for bottles, food containers, packaging films, textile fibers, and other industrial applications.",
 
                 keyProperties: [
@@ -592,8 +592,8 @@ export const products = [
                 image: "/product-image/Calcium-Carbonate.webp",
                 bannerImg: "/product-banner/ccp-banner.webp",
                 href: "/products/precipitated-calcium",
-                metaTitle: "Calcium Carbonate Powder (PCC, GCC, Marble Powder) | Resol Industries Limited",
-                metaDescription: "Resol Industries Limited supplies Calcium Carbonate Powder in PCC, GCC (coated / uncoated) and Marble Powder grades for footwear, pharmaceuticals, paper, rubber, pipes, cables, paints, and PVC applications.",
+                metaTitle: "Calcium Carbonate Powder Supplier | Resol Industries",
+                metaDescription: "Explore Calcium Carbonate Powder, including PCC, GCC and Marble Powder grades, for industrial applications. Contact Resol Industries for specifications.",
                 shortDescription: "Calcium Carbonate Powder in PCC, GCC(coated / uncoated) and Marble Powder grades for footwear, pharmaceuticals, paper, rubber, pipes, cables, paints, and PVC applications.",
 
                 bannerTag: "PCC · GCC · Marble Powder",
@@ -730,8 +730,8 @@ export const products = [
                 image: "/product-image/citric-acid.webp",
                 bannerImg: "/product-banner/citric-banner2.webp",
                 href: "/products/citric-acid",
-                metaTitle: "Citric Acid Importer & Supplier in India | Resol Industries Limited",
-                metaDescription: "Resol Industries Limited supplies Citric Acid in anhydrous and monohydrate forms for food processing, pharmaceuticals, cosmetics, cleaning products, water treatment, and industrial uses.",
+                metaTitle: "Citric Acid Supplier in India | Resol Industries",
+                metaDescription: "Explore Citric Acid for food processing, cleaning and industrial applications. Contact Resol Industries for available forms, specifications and supply enquiries.",
                 shortDescription: "Versatile and biodegradable Citric Acid for food and beverages, pharmaceuticals, cosmetics, cleaning products, water treatment, and industrial applications.",
 
                 keyProperties: [
@@ -825,8 +825,8 @@ export const products = [
                 bannerImg: "/product-banner/DBP_Ban_.webp",
                 href: "/products/dbp",
                 packagingSize: "220 / Flexi",
-                metaTitle: "Dibutyl Phthalate (DBP) | Resol Industries Limited",
-                metaDescription: "Dibutyl Phthalate (DBP) is used in PVC footwear, PVC pipes, flooring, elastomers, lacquers, explosives, printing inks, adhesives, and paper coatings.",
+                metaTitle: "Dibutyl Phthalate (DBP) Supplier | Resol Industries",
+                metaDescription: "Explore Dibutyl Phthalate (DBP) and its listed applications. Contact Resol Industries for product specifications and supply enquiries.",
                 shortDescription: "Dibutyl phthalate (DBP) is used in PVC footwear, PVC pipes, and flooring.",
 
                 keyProperties: [
@@ -903,8 +903,8 @@ export const products = [
                 bannerImg: "/product-banner/DOP_.webp",
                 href: "/products/dop",
                 packagingSize: "220 / Flexi",
-                metaTitle: "DOP Plasticizer Importer in India | Resol Industries Limited",
-                metaDescription: "Resol Industries Limited is a trusted Dioctyl Phthalate (DOP) importer and supplier in India for flexible PVC products, wire and cable coatings, flooring, synthetic leather, and films.",
+                metaTitle: "Dioctyl Phthalate (DOP) Importer in India | Resol Industries",
+                metaDescription: "Source Dioctyl Phthalate (DOP) from Resol Industries for flexible PVC applications, including cables, flooring and synthetic leather. Enquire for specifications.",
                 shortDescription: "Versatile and cost-effective Dioctyl Phthalate (DOP) plasticizer for flexible PVC products, wire coatings, flooring, synthetic leather, films, and other industrial applications.",
 
                 keyProperties: [
@@ -990,9 +990,9 @@ export const products = [
                 hidePackaging: true,
                 bannerTag: "Phthalate-Free Plasticizer",
 
-                metaTitle: "Dioctyl Terephthalate (DOTP) | Resol Industries Limited",
+                metaTitle: "Dioctyl Terephthalate (DOTP) Supplier | Resol Industries",
                 metaDescription:
-                    "Dioctyl Terephthalate (DOTP) is a clear, colorless, phthalate-free PVC plasticizer used in film and sheet, calendaring, automotive parts, coated fabrics, flooring, wall coverings, and wire and cable.",
+                    "Explore Dioctyl Terephthalate (DOTP) for PVC applications including films, flooring and cables. Contact Resol Industries for specifications and supply enquiries.",
 
                 shortDescription:
                     "DOTP is a clear, colorless, phthalate-free general purpose PVC plasticizer that is insoluble in water.",
@@ -1077,9 +1077,9 @@ export const products = [
                 href: "/products/dinp",
                 bannerTag: "Diisononyl Phthalate",
                 hidePackaging: true,
-                metaTitle: "Diisononyl Phthalate (DINP) | Resol Industries Limited",
+                metaTitle: "Diisononyl Phthalate (DINP) Supplier | Resol Industries",
                 metaDescription:
-                    "Diisononyl Phthalate (DINP), CAS No. 28553-12-0, is a nearly colorless, clear, practically anhydrous oily liquid that is compatible with the monomeric plasticizers commonly used in PVC.",
+                    "Explore Diisononyl Phthalate (DINP) for PVC applications. Contact Resol Industries for product specifications and supply enquiries.",
 
                 shortDescription:
                     "DINP (Diisononyl phthalate) is a nearly colorless, clear and practically anhydrous oily liquid.",
@@ -1141,9 +1141,9 @@ export const products = [
                 bannerImg: "/product-banner/mela-baner.webp",
                 href: "/products/melamine",
 
-                metaTitle: "Melamine Importer & Supplier in India | Resol Industries Limited",
+                metaTitle: "Melamine Supplier in India | Resol Industries",
                 metaDescription:
-                    "Resol Industries Limited supplies Melamine for tableware, kitchenware, household products, and commercial applications. Contact our team for product specifications and supply inquiries.",
+                    "Explore Melamine for tableware, kitchenware and industrial applications. Contact Resol Industries for product specifications and supply enquiries.",
 
                 shortDescription:
                     "Durable and lightweight Melamine for tableware, kitchen products, household items, restaurants, commercial use, and outdoor dining applications.",
@@ -1284,6 +1284,8 @@ export const products = [
                 image: "/product-image/stablier.webp",
                 bannerImg: "/product-banner/stablier-banner.webp",
                 href: "/products/stablizers",
+                metaTitle: "PVC Stabilizers Supplier in India | Resol Industries",
+                metaDescription: "Explore PVC Stabilizers for PVC processing applications. Contact Resol Industries for product specifications, grades and supply enquiries.",
                 keyProperties: [
                     {
                         name: "Thermal Stability",
@@ -1319,9 +1321,9 @@ export const products = [
                 bannerImg: "/product-banner/titanium-banner.webp",
                 href: "/products/titanium-dioxide",
 
-                metaTitle: "Titanium Dioxide Importer in India | Resol Industries Limited",
+                metaTitle: "Titanium Dioxide Supplier | Resol Industries",
                 metaDescription:
-                    "Resol Industries Limited supplies Titanium Dioxide (TiO₂) for plastics, paints, coatings, masterbatches, and PVC products requiring whiteness, brightness, and opacity.",
+                    "Explore Titanium Dioxide for plastics, paints, coatings and masterbatches. Contact Resol Industries for product specifications and supply enquiries.",
 
                 shortDescription:
                     "High-performance Titanium Dioxide (TiO₂) for plastics, paints, coatings, masterbatches, and other applications requiring excellent whiteness, brightness, opacity, and UV resistance.",
@@ -1446,9 +1448,9 @@ export const products = [
                 bannerImg: "/product-banner/strtic-banner.webp",
                 href: "/products/stearic-acid",
 
-                metaTitle: "Stearic Acid Importer in India | Resol Industries Limited",
+                metaTitle: "Stearic Acid Supplier in India | Resol Industries",
                 metaDescription:
-                    "Resol Industries Limited supplies Stearic Acid for rubber compounding, plastic manufacturing, polymer processing, lubrication, and vulcanization applications across industries.",
+                    "Explore Stearic Acid for rubber compounding, plastics and polymer processing. Contact Resol Industries for product specifications and supply enquiries.",
 
                 shortDescription:
                     "Versatile Stearic Acid for rubber compounding, plastics, polymer processing, lubrication, and other industrial applications.",
@@ -1569,9 +1571,9 @@ export const products = [
                 bannerImg: "/product-banner/zc-banner.webp",
                 href: "/products/zinc-oxide",
 
-                metaTitle: "Zinc Oxide Importer in India | Resol Industries Limited",
+                metaTitle: "Zinc Oxide Supplier in India | Resol Industries",
                 metaDescription:
-                    "Source Zinc Oxide from Resol Industries Limited for rubber vulcanization, polymer applications, coatings, and industrial products. Contact us for specifications and supply details.",
+                    "Explore Zinc Oxide for rubber, coatings and polymer applications. Contact Resol Industries for product specifications and supply enquiries.",
 
                 shortDescription:
                     "Versatile Zinc Oxide for rubber vulcanization, polymers, medical products, coatings, consumer goods, and other industrial applications.",
@@ -1697,9 +1699,9 @@ export const products = [
                 bannerImg: "/product-banner/cb-banner.webp",
                 href: "/products/carbon-black",
 
-                metaTitle: "Carbon Black Importer in India | Resol Industries Limited",
+                metaTitle: "Carbon Black Supplier in India | Resol Industries",
                 metaDescription:
-                    "Resol Industries Limited is a reliable Carbon Black importer and supplier in India for tire manufacturing, rubber products, plastics, automotive components, and industrial applications.",
+                    "Explore Carbon Black for tires, rubber, plastics and industrial applications. Contact Resol Industries for grade details and supply enquiries.",
 
                 shortDescription:
                     "High-performance Carbon Black for rubber, plastics, tires, automotive components, coatings, and other industrial applications.",
@@ -1824,8 +1826,8 @@ export const products = [
                 image: "/product-image/zinc-Stearate.webp",
                 bannerImg: "/product-banner/zinc-banner2.webp",
                 href: "/products/zinc-stearate",
-                metaTitle: "Zinc Stearate (Grade PPT) | Resol Industries Limited",
-                metaDescription: "Zinc Stearate (Zinc Octadecanoate), Grade PPT, CAS No. 557-05-1. White fine powder packed in 25 kg PP bags or laminated paper bags with extra inner polyliner.",
+                metaTitle: "Zinc Stearate Grade PPT Supplier | Resol Industries",
+                metaDescription: "Explore Zinc Stearate Grade PPT from Resol Industries. Review available specifications and packaging details, and contact our team for supply enquiries.",
                 shortDescription: "Zinc Stearate (Zinc Octadecanoate), Grade PPT, supplied as a white fine powder.",
                 bannerTag: "Grade PPT",
                 packagingSize: "25 KG",
@@ -1865,9 +1867,9 @@ export const products = [
                 bannerImg: "/product-banner/silica-banner232.webp",
                 href: "/products/precipitated-silica",
 
-                metaTitle: "Precipitated Silica Importer in India | Resol Industries Limited",
+                metaTitle: "Precipitated Silica Supplier in India | Resol Industries",
                 metaDescription:
-                    "Resol Industries Limited supplies Precipitated Silica for tire manufacturing, rubber products, elastomers, coatings, and industrial compounds, supporting diverse material requirements.",
+                    "Explore Precipitated Silica for rubber, tire, coating and industrial applications. Contact Resol Industries for specifications and supply enquiries.",
 
                 shortDescription:
                     "High-purity and high-surface-area precipitated silica for rubber products, tire manufacturing, elastomers, coatings, and other industrial applications.",

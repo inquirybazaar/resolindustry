@@ -2,8 +2,8 @@ import React from 'react'
 import About from './About'
 
 export const metadata = {
-    title: "About Resol Industries Limited | Polymer & PET Resin Importer",
-    description: "Learn about Resol Industries Limited (RIL), established in 2005, a trusted importer and distributor of PVC Resin, Calcium Carbonate, polymers, and chemicals in India.",
+    title: "About Resol Industries | Company & Distribution Profile",
+    description: "Learn about Resol Industries, its experience in importing and distributing polymers, chemicals and industrial raw materials across India.",
 };
 
 export default function page() {

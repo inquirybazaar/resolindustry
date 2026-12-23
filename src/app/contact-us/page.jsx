@@ -2,8 +2,8 @@ import React from 'react'
 import ContactPage from './Contact'
 
 export const metadata = {
-    title: "Contact Resol Industries Limited | PVC Resin Importer in India",
-    description: "Contact Resol Industries Limited for PVC Resin, Calcium Carbonate, polymers, and chemicals. Connect with our team for product details, pricing, and supply inquiries.",
+    title: "Contact Resol Industries | Product & Supply Enquiries",
+    description: "Contact Resol Industries for polymer, PVC resin, Calcium Carbonate and chemical product enquiries. Reach our team for specifications and supply information.",
 };
 
 export default function page() {
